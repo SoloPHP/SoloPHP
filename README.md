@@ -4,7 +4,9 @@
 
 Solo is not a framework. Each package does one job: a router, a container, request DTOs, a validator, repositories, a logger. They meet at PSR interfaces, and at [solophp/contracts](https://github.com/SoloPHP/Contracts) where PSR has none, so you can take one package into any project or replace one with another implementation. Two starter applications show how they fit together.
 
-[Website](https://solophp.github.io/) · [Getting started](https://solophp.github.io/guide/getting-started.html) · [Packages](https://solophp.github.io/packages.html) · [Packagist](https://packagist.org/packages/solophp/)
+[Try the live demo](https://solophp.github.io/Skeleton/) · [Website](https://solophp.github.io/) · [Getting started](https://solophp.github.io/guide/getting-started.html) · [Packages](https://solophp.github.io/packages.html) · [Packagist](https://packagist.org/packages/solophp/)
+
+Create a task and follow the request through the SoloPHP packages, right in your browser. No installation required.
 
 ## Start a project
 
