@@ -1,4 +1,7 @@
-![SoloPHP — Small, independent PSR packages for PHP.](./assets/graphite.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
+  <img src="./assets/banner-light.png" alt="SoloPHP — Small, independent PSR packages for PHP.">
+</picture>
 
 **[Live demo](https://solophp.github.io/Skeleton/) · [Website](https://solophp.github.io/) · [Getting started](https://solophp.github.io/guide/getting-started.html) · [Packagist](https://packagist.org/packages/solophp/) · [Starters](#start-a-project)**
 
