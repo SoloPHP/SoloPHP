@@ -1,12 +1,150 @@
-# SoloPHP
+![SoloPHP — Small, independent PSR packages for PHP.](./assets/banner.png)
 
-**Small, independent PSR packages for PHP. Use one, or all of them together.**
+**[Live demo](https://solophp.github.io/Skeleton/) · [Website](https://solophp.github.io/) · [Getting started](https://solophp.github.io/guide/getting-started.html) · [Packagist](https://packagist.org/packages/solophp/) · [Starters](#start-a-project)**
 
-Solo is not a framework. Each package does one job: a router, a container, request DTOs, a validator, repositories, a logger. They meet at PSR interfaces, and at [solophp/contracts](https://github.com/SoloPHP/Contracts) where PSR has none, so you can take one package into any project or replace one with another implementation. Two starter applications show how they fit together.
+[HTTP kernel](#http-kernel) · [Input](#input) · [Data](#data) · [Infrastructure](#infrastructure) · [Frontend](#frontend)
 
-[Try the live demo](https://solophp.github.io/Skeleton/) · [Website](https://solophp.github.io/) · [Getting started](https://solophp.github.io/guide/getting-started.html) · [Packages](https://solophp.github.io/packages.html) · [Packagist](https://packagist.org/packages/solophp/)
+## HTTP kernel
 
-Create a task and follow the request through the SoloPHP packages, right in your browser. No installation required.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/layers.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Application">Application</a></h3>
+      <p>Run PSR-15 middleware, register services and dispatch requests to routes.</p>
+      <a href="https://solophp.github.io/Application/">Docs</a> · <a href="https://github.com/SoloPHP/Application">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/application"><img src="https://img.shields.io/packagist/v/solophp/application?label=&amp;color=16865b" alt="solophp/application version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/route.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Router">Router</a></h3>
+      <p>Match routes, group endpoints and generate URLs from route names.</p>
+      <a href="https://solophp.github.io/Router/">Docs</a> · <a href="https://github.com/SoloPHP/Router">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/router"><img src="https://img.shields.io/packagist/v/solophp/router?label=&amp;color=16865b" alt="solophp/router version" align="absmiddle"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/box.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Container">Container</a></h3>
+      <p>Autowire dependencies and lazy-load services in a PSR-11 container.</p>
+      <a href="https://solophp.github.io/Container/">Docs</a> · <a href="https://github.com/SoloPHP/Container">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/container"><img src="https://img.shields.io/packagist/v/solophp/container?label=&amp;color=16865b" alt="solophp/container version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/send.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/HTTP-Emitter">HTTP Emitter</a></h3>
+      <p>Send PSR-7 responses with headers, status codes and streamed bodies.</p>
+      <a href="https://github.com/SoloPHP/HTTP-Emitter#readme">README</a> · <a href="https://github.com/SoloPHP/HTTP-Emitter">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/http-emitter"><img src="https://img.shields.io/packagist/v/solophp/http-emitter?label=&amp;color=16865b" alt="solophp/http-emitter version" align="absmiddle"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/file-code.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Contracts">Contracts</a></h3>
+      <p>Share common PHP interfaces across packages where PSR has no equivalent.</p>
+      <a href="https://github.com/SoloPHP/Contracts#readme">README</a> · <a href="https://github.com/SoloPHP/Contracts">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/contracts"><img src="https://img.shields.io/packagist/v/solophp/contracts?label=&amp;color=16865b" alt="solophp/contracts version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/globe.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/HTTP-Client">HTTP Client</a></h3>
+      <p>Send PSR-18 requests with Guzzle, retry safely and redact sensitive logs.</p>
+      <a href="https://solophp.github.io/HTTP-Client/">Docs</a> · <a href="https://github.com/SoloPHP/HTTP-Client">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/http-client"><img src="https://img.shields.io/packagist/v/solophp/http-client?label=&amp;color=16865b" alt="solophp/http-client version" align="absmiddle"></a>
+    </td>
+  </tr>
+</table>
+
+## Input
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/corner-down-left.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Input">Input</a></h3>
+      <p>Convert request data into typed, immutable DTOs using PHP attributes.</p>
+      <a href="https://solophp.github.io/Input/">Docs</a> · <a href="https://github.com/SoloPHP/Input">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/input"><img src="https://img.shields.io/packagist/v/solophp/input?label=&amp;color=16865b" alt="solophp/input version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/list-checks.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Validator">Validator</a></h3>
+      <p>Compile validation rules once and return structured errors for each field.</p>
+      <a href="https://solophp.github.io/Validator/">Docs</a> · <a href="https://github.com/SoloPHP/Validator">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/validator"><img src="https://img.shields.io/packagist/v/solophp/validator?label=&amp;color=16865b" alt="solophp/validator version" align="absmiddle"></a>
+    </td>
+  </tr>
+</table>
+
+## Data
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/database.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Repository">Repository</a></h3>
+      <p>Query typed repositories with Doctrine DBAL, relations and transactions.</p>
+      <a href="https://solophp.github.io/Repository/">Docs</a> · <a href="https://github.com/SoloPHP/Repository">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/repository"><img src="https://img.shields.io/packagist/v/solophp/repository?label=&amp;color=16865b" alt="solophp/repository version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/hard-drive.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Cache">Cache</a></h3>
+      <p>Cache typed values in Redis or on disk through a PSR-16 interface.</p>
+      <a href="https://solophp.github.io/Cache/">Docs</a> · <a href="https://github.com/SoloPHP/Cache">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/cache"><img src="https://img.shields.io/packagist/v/solophp/cache?label=&amp;color=16865b" alt="solophp/cache version" align="absmiddle"></a>
+    </td>
+  </tr>
+</table>
+
+## Infrastructure
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/scroll-text.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Logger">Logger</a></h3>
+      <p>Write PSR-3 logs to files or stderr in plain text, JSON or logfmt.</p>
+      <a href="https://solophp.github.io/Logger/">Docs</a> · <a href="https://github.com/SoloPHP/Logger">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/logger"><img src="https://img.shields.io/packagist/v/solophp/logger?label=&amp;color=16865b" alt="solophp/logger version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/settings.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Dotenv">Dotenv</a></h3>
+      <p>Load layered .env files and read configuration values with typed accessors.</p>
+      <a href="https://solophp.github.io/Dotenv/">Docs</a> · <a href="https://github.com/SoloPHP/Dotenv">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/dotenv"><img src="https://img.shields.io/packagist/v/solophp/dotenv?label=&amp;color=16865b" alt="solophp/dotenv version" align="absmiddle"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/radio.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Event-Dispatcher">Event Dispatcher</a></h3>
+      <p>Dispatch PSR-14 events to listeners by class, interface and priority.</p>
+      <a href="https://solophp.github.io/Event-Dispatcher/">Docs</a> · <a href="https://github.com/SoloPHP/Event-Dispatcher">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/event-dispatcher"><img src="https://img.shields.io/packagist/v/solophp/event-dispatcher?label=&amp;color=16865b" alt="solophp/event-dispatcher version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/list-ordered.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Job-Queue">Job Queue</a></h3>
+      <p>Process database-backed jobs with a worker and per-job retry policies.</p>
+      <a href="https://solophp.github.io/Job-Queue/">Docs</a> · <a href="https://github.com/SoloPHP/Job-Queue">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/job-queue"><img src="https://img.shields.io/packagist/v/solophp/job-queue?label=&amp;color=16865b" alt="solophp/job-queue version" align="absmiddle"></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/gauge.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Rate-Limiter">Rate Limiter</a></h3>
+      <p>Limit requests per key with Redis or an in-memory adapter for tests.</p>
+      <a href="https://github.com/SoloPHP/Rate-Limiter#readme">README</a> · <a href="https://github.com/SoloPHP/Rate-Limiter">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/rate-limiter"><img src="https://img.shields.io/packagist/v/solophp/rate-limiter?label=&amp;color=16865b" alt="solophp/rate-limiter version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/key-round.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Tokens">Tokens</a></h3>
+      <p>Issue tokens for invitations, password resets and sessions. Store only hashes.</p>
+      <a href="https://solophp.github.io/Tokens/">Docs</a> · <a href="https://github.com/SoloPHP/Tokens">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/tokens"><img src="https://img.shields.io/packagist/v/solophp/tokens?label=&amp;color=16865b" alt="solophp/tokens version" align="absmiddle"></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><img src="./assets/image.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Image">Image</a></h3>
+      <p>Resize, rotate and encode images in JPEG, PNG and WebP with GD.</p>
+      <a href="https://solophp.github.io/Image/">Docs</a> · <a href="https://github.com/SoloPHP/Image">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/image"><img src="https://img.shields.io/packagist/v/solophp/image?label=&amp;color=16865b" alt="solophp/image version" align="absmiddle"></a>
+    </td>
+  </tr>
+</table>
+
+## Frontend
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/panels-top-left.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Inertia">Inertia</a></h3>
+      <p>Connect PSR-7 and PSR-15 apps to Inertia.js 3 with SSR and deferred props.</p>
+      <a href="https://solophp.github.io/Inertia/">Docs</a> · <a href="https://github.com/SoloPHP/Inertia">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/inertia"><img src="https://img.shields.io/packagist/v/solophp/inertia?label=&amp;color=16865b" alt="solophp/inertia version" align="absmiddle"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><img src="./assets/zap.svg" width="22" alt="" align="absmiddle"> &nbsp;<a href="https://github.com/SoloPHP/Vite">Vite</a></h3>
+      <p>Load frontend assets from the Vite dev server or a production manifest.</p>
+      <a href="https://github.com/SoloPHP/Vite#readme">README</a> · <a href="https://github.com/SoloPHP/Vite">Source</a> &nbsp; <a href="https://packagist.org/packages/solophp/vite"><img src="https://img.shields.io/packagist/v/solophp/vite?label=&amp;color=16865b" alt="solophp/vite version" align="absmiddle"></a>
+    </td>
+  </tr>
+</table>
+
+[All packages](https://solophp.github.io/packages.html) · PHP 8.3+ · Container requires PHP 8.4+
 
 ## Start a project
 
@@ -29,145 +167,6 @@ Both starters need PHP 8.4 and Composer. They include tests and are set up for P
 Create the project with `composer create-project solophp/inertia-svelte-skeleton my-app`.
 
 [Set up PHP and Vite](https://solophp.github.io/guide/inertia.html)
-
-## Packages
-
-Every package runs on PHP 8.3 or later, except Container, which needs 8.4.
-
-<table>
-  <thead>
-    <tr><th scope="col">Package</th><th scope="col">What it does</th><th scope="col">Docs</th><th scope="col">Latest version</th></tr>
-  </thead>
-  <tbody>
-    <tr><th colspan="4" scope="rowgroup" align="left"><a name="http-kernel"></a>HTTP kernel</th></tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Application">solophp/application</a></td>
-      <td>PSR-15 kernel: service providers, a middleware pipeline, routing and a route cache</td>
-      <td><a href="https://solophp.github.io/Application/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/application"><img src="https://img.shields.io/packagist/v/solophp/application?label=" alt="Latest version of solophp/application"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Router">solophp/router</a></td>
-      <td>Routes, groups and parameter patterns, compiled for matching; URLs built from route names</td>
-      <td><a href="https://solophp.github.io/Router/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/router"><img src="https://img.shields.io/packagist/v/solophp/router?label=" alt="Latest version of solophp/router"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Container">solophp/container</a></td>
-      <td>PSR-11 container with autowiring, interface binding and lazy services</td>
-      <td><a href="https://solophp.github.io/Container/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/container"><img src="https://img.shields.io/packagist/v/solophp/container?label=" alt="Latest version of solophp/container"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/HTTP-Emitter">solophp/http-emitter</a></td>
-      <td>Sends a PSR-7 response: status line, headers and a streamed body</td>
-      <td><a href="https://github.com/SoloPHP/HTTP-Emitter#readme">README</a></td>
-      <td><a href="https://packagist.org/packages/solophp/http-emitter"><img src="https://img.shields.io/packagist/v/solophp/http-emitter?label=" alt="Latest version of solophp/http-emitter"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Contracts">solophp/contracts</a></td>
-      <td>The interfaces the packages share where PSR has none</td>
-      <td><a href="https://github.com/SoloPHP/Contracts#readme">README</a></td>
-      <td><a href="https://packagist.org/packages/solophp/contracts"><img src="https://img.shields.io/packagist/v/solophp/contracts?label=" alt="Latest version of solophp/contracts"></a></td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr><th colspan="4" scope="rowgroup" align="left"><a name="input"></a>Input</th></tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Input">solophp/input</a></td>
-      <td>Typed, immutable request DTOs, validated, cast and processed by attributes</td>
-      <td><a href="https://solophp.github.io/Input/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/input"><img src="https://img.shields.io/packagist/v/solophp/input?label=" alt="Latest version of solophp/input"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Validator">solophp/validator</a></td>
-      <td>Rule strings compiled once, one structured error per field</td>
-      <td><a href="https://solophp.github.io/Validator/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/validator"><img src="https://img.shields.io/packagist/v/solophp/validator?label=" alt="Latest version of solophp/validator"></a></td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr><th colspan="4" scope="rowgroup" align="left"><a name="data"></a>Data</th></tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Repository">solophp/repository</a></td>
-      <td>Typed table repositories over Doctrine DBAL, with translations, batch-loaded relations, stable pages and transactions</td>
-      <td><a href="https://solophp.github.io/Repository/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/repository"><img src="https://img.shields.io/packagist/v/solophp/repository?label=" alt="Latest version of solophp/repository"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Cache">solophp/cache</a></td>
-      <td>PSR-16 cache with file and Redis adapters: atomic file writes, isolated Redis namespaces and typed values</td>
-      <td><a href="https://solophp.github.io/Cache/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/cache"><img src="https://img.shields.io/packagist/v/solophp/cache?label=" alt="Latest version of solophp/cache"></a></td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr><th colspan="4" scope="rowgroup" align="left"><a name="infrastructure"></a>Infrastructure</th></tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Logger">solophp/logger</a></td>
-      <td>PSR-3 logger for files shared across processes and for standard error, in line, JSON or logfmt</td>
-      <td><a href="https://solophp.github.io/Logger/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/logger"><img src="https://img.shields.io/packagist/v/solophp/logger?label=" alt="Latest version of solophp/logger"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Dotenv">solophp/dotenv</a></td>
-      <td>Strict <code>.env</code> loader: layered files, server variables first, all-or-nothing loading and typed accessors</td>
-      <td><a href="https://solophp.github.io/Dotenv/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/dotenv"><img src="https://img.shields.io/packagist/v/solophp/dotenv?label=" alt="Latest version of solophp/dotenv"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Event-Dispatcher">solophp/event-dispatcher</a></td>
-      <td>PSR-14 event dispatcher with priorities, subscribers, listeners matched by class or interface, and stoppable events</td>
-      <td><a href="https://solophp.github.io/Event-Dispatcher/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/event-dispatcher"><img src="https://img.shields.io/packagist/v/solophp/event-dispatcher?label=" alt="Latest version of solophp/event-dispatcher"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Job-Queue">solophp/job-queue</a></td>
-      <td>Database-backed job queue: leased claims with ownership tokens, per-job retry policies, a long-running worker</td>
-      <td><a href="https://solophp.github.io/Job-Queue/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/job-queue"><img src="https://img.shields.io/packagist/v/solophp/job-queue?label=" alt="Latest version of solophp/job-queue"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Rate-Limiter">solophp/rate-limiter</a></td>
-      <td>Atomic per-key rate limits: fixed or renewable windows in Redis, with an in-memory twin for tests</td>
-      <td><a href="https://github.com/SoloPHP/Rate-Limiter#readme">README</a></td>
-      <td><a href="https://packagist.org/packages/solophp/rate-limiter"><img src="https://img.shields.io/packagist/v/solophp/rate-limiter?label=" alt="Latest version of solophp/rate-limiter"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Tokens">solophp/tokens</a></td>
-      <td>Tokens for reset links, invitations and sessions: random secrets stored only as hashes, in Redis or in memory</td>
-      <td><a href="https://solophp.github.io/Tokens/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/tokens"><img src="https://img.shields.io/packagist/v/solophp/tokens?label=" alt="Latest version of solophp/tokens"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/HTTP-Client">solophp/http-client</a></td>
-      <td>Immutable PSR-18 client on Guzzle: safe retries, credentials bound to their origin and redacted logs</td>
-      <td><a href="https://solophp.github.io/HTTP-Client/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/http-client"><img src="https://img.shields.io/packagist/v/solophp/http-client?label=" alt="Latest version of solophp/http-client"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Image">solophp/image</a></td>
-      <td>Immutable GD images: EXIF orientation, bounded resizing, JPEG, PNG and WebP encoding, and smaller-only optimization</td>
-      <td><a href="https://solophp.github.io/Image/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/image"><img src="https://img.shields.io/packagist/v/solophp/image?label=" alt="Latest version of solophp/image"></a></td>
-    </tr>
-  </tbody>
-  <tbody>
-    <tr><th colspan="4" scope="rowgroup" align="left"><a name="frontend"></a>Frontend</th></tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Inertia">solophp/inertia</a></td>
-      <td>Inertia.js 3 server adapter for PSR-7 and PSR-15: partial reloads, deferred props, flash data, SSR, Precognition</td>
-      <td><a href="https://solophp.github.io/Inertia/">Docs</a></td>
-      <td><a href="https://packagist.org/packages/solophp/inertia"><img src="https://img.shields.io/packagist/v/solophp/inertia?label=" alt="Latest version of solophp/inertia"></a></td>
-    </tr>
-    <tr>
-      <td nowrap="nowrap"><a href="https://github.com/SoloPHP/Vite">solophp/vite</a></td>
-      <td>Vite without a framework: the tags that load entries from the dev server or the build manifest, an asset version and a Twig function</td>
-      <td><a href="https://github.com/SoloPHP/Vite#readme">README</a></td>
-      <td><a href="https://packagist.org/packages/solophp/vite"><img src="https://img.shields.io/packagist/v/solophp/vite?label=" alt="Latest version of solophp/vite"></a></td>
-    </tr>
-  </tbody>
-</table>
 
 ## Legacy
 
