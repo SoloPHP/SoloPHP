@@ -1,4 +1,4 @@
-![SoloPHP — Small, independent PSR packages for PHP.](./assets/profile-banner.png)
+![SoloPHP — Small, independent PSR packages for PHP.](./assets/graphite.png)
 
 **[Live demo](https://solophp.github.io/Skeleton/) · [Website](https://solophp.github.io/) · [Getting started](https://solophp.github.io/guide/getting-started.html) · [Packagist](https://packagist.org/packages/solophp/) · [Starters](#start-a-project)**
 
