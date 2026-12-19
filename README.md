@@ -2,7 +2,7 @@
 
 # SoloPHP
 
-**Small, independent PSR packages for PHP.**  
+**Small, independent PSR packages for PHP.**<br>
 Use one, or all of them together.
 
 [Live demo](https://solophp.github.io/Skeleton/) · [Website](https://solophp.github.io/) · [Getting started](https://solophp.github.io/guide/getting-started.html) · [Packagist](https://packagist.org/packages/solophp/) · [Starters](#start-a-project)
