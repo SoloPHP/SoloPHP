@@ -40,6 +40,7 @@ Use one, or all of them together.
 - **[Job Queue](https://github.com/SoloPHP/Job-Queue)** — Process database-backed jobs with a worker and per-job retry policies. [Docs](https://solophp.github.io/Job-Queue/)
 - **[Rate Limiter](https://github.com/SoloPHP/Rate-Limiter)** — Limit requests per key with Redis or an in-memory adapter for tests. [README](https://github.com/SoloPHP/Rate-Limiter#readme)
 - **[Tokens](https://github.com/SoloPHP/Tokens)** — Issue tokens for invitations, password resets and sessions. Store only hashes. [Docs](https://solophp.github.io/Tokens/)
+- **[Auth](https://github.com/SoloPHP/Auth)** — Verify passwords, limit login attempts and manage revocable sessions. [Docs](https://solophp.github.io/Auth/)
 - **[Image](https://github.com/SoloPHP/Image)** — Resize, rotate and encode images in JPEG, PNG and WebP with GD. [Docs](https://solophp.github.io/Image/)
 
 ### Frontend
