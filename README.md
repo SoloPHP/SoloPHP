@@ -20,7 +20,6 @@ Use one, or all of them together.
 - **[Container](https://github.com/SoloPHP/Container)** — Autowire dependencies and lazy-load services in a PSR-11 container. [Docs](https://solophp.github.io/Container/)
 - **[HTTP Emitter](https://github.com/SoloPHP/HTTP-Emitter)** — Send PSR-7 responses with headers, status codes and streamed bodies. [README](https://github.com/SoloPHP/HTTP-Emitter#readme)
 - **[Contracts](https://github.com/SoloPHP/Contracts)** — Share common PHP interfaces across packages where PSR has no equivalent. [README](https://github.com/SoloPHP/Contracts#readme)
-- **[HTTP Client](https://github.com/SoloPHP/HTTP-Client)** — Send PSR-18 requests with Guzzle, retry safely and redact sensitive logs. [Docs](https://solophp.github.io/HTTP-Client/)
 
 ### Input
 
@@ -41,6 +40,7 @@ Use one, or all of them together.
 - **[Rate Limiter](https://github.com/SoloPHP/Rate-Limiter)** — Limit requests per key with Redis or an in-memory adapter for tests. [README](https://github.com/SoloPHP/Rate-Limiter#readme)
 - **[Tokens](https://github.com/SoloPHP/Tokens)** — Issue tokens for invitations, password resets and sessions. Store only hashes. [Docs](https://solophp.github.io/Tokens/)
 - **[Auth](https://github.com/SoloPHP/Auth)** — Verify passwords, limit login attempts and manage revocable sessions. [Docs](https://solophp.github.io/Auth/)
+- **[HTTP Client](https://github.com/SoloPHP/HTTP-Client)** — Send PSR-18 requests with Guzzle, retry safely and redact sensitive logs. [Docs](https://solophp.github.io/HTTP-Client/)
 - **[Image](https://github.com/SoloPHP/Image)** — Resize, rotate and encode images in JPEG, PNG and WebP with GD. [Docs](https://solophp.github.io/Image/)
 
 ### Frontend
@@ -48,11 +48,11 @@ Use one, or all of them together.
 - **[Inertia](https://github.com/SoloPHP/Inertia)** — Connect PSR-7 and PSR-15 apps to Inertia.js 3 with SSR and deferred props. [Docs](https://solophp.github.io/Inertia/)
 - **[Vite](https://github.com/SoloPHP/Vite)** — Load frontend assets from the Vite dev server or a production manifest. [README](https://github.com/SoloPHP/Vite#readme)
 
-[All packages](https://solophp.github.io/packages.html) · PHP 8.3+ · Container requires PHP 8.4+
+[All packages](https://solophp.github.io/packages.html) · Most libraries require PHP 8.3+. Contracts and HTTP Emitter support PHP 8.1+, while Container and both starters require PHP 8.4+.
 
 ## Start a project
 
-Both starters need PHP 8.4 and Composer. They include tests and are set up for PHPUnit, PHPStan at level max and PSR-12.
+Both starters need PHP 8.4 or later and Composer. They include tests and are set up for PHPUnit, PHPStan at level max and PSR-12.
 
 ### Skeleton · JSON API
 
