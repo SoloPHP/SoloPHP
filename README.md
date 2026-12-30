@@ -62,7 +62,7 @@ Both starters need PHP 8.4 or later and Composer. They include tests and are set
 2. Enter the project directory with `cd my-app`.
 3. Start the API with `composer serve`.
 
-[Build your first module](https://solophp.github.io/guide/getting-started.html)
+[Build your first module](https://solophp.github.io/guide/getting-started.html) · [Add authentication](https://solophp.github.io/guide/authentication.html)
 
 ### Inertia Svelte Skeleton · Web app
 
@@ -70,7 +70,7 @@ Both starters need PHP 8.4 or later and Composer. They include tests and are set
 
 Create the project with `composer create-project solophp/inertia-svelte-skeleton my-app`.
 
-[Set up PHP and Vite](https://solophp.github.io/guide/inertia.html)
+[Set up PHP and Vite](https://solophp.github.io/guide/inertia.html) · [Add authentication](https://solophp.github.io/guide/inertia-authentication.html)
 
 ## Legacy
 
